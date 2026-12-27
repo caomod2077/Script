@@ -1,5 +1,3 @@
-local TeleportService = game:GetService("TeleportService")
-local player = game:GetService("Players").LocalPlayer
 local placeScripts = {
     -- Animal Hospital
     [78515283254292] = function()
