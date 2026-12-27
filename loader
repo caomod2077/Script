@@ -46,7 +46,7 @@ local placeScripts = {
     -- Murder Mystery 2
     [142823291] = function()
         task.spawn(function()
-            print("[FOXNAME] the script currently being rebuilt")
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/FoxnameTeam/OSS/refs/heads/main/Murder-Mystery-2/main.luau"))()
         end)
     end,
 
